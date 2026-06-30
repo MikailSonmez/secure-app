@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.7",
+    "@vue/runtime-core": "^3.5.39",
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.3.5"
+  }
+}
