@@ -51,6 +51,8 @@ onMounted(fetchData)
   <div>
     <h1>Full Stack System</h1>
 
+    <button @click="$router.push('/algorithms')" style="margin-bottom:10px; background:green; color:white; padding:5px 10px;">Go to Algorithms</button>
+
     <input v-model="title" placeholder="New document" />
     <button @click="addDoc">Add</button>
 
